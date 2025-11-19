@@ -1,0 +1,5 @@
+{
+  "name": "Nepali OCR Studio",
+  "description": "A professional tool to extract editable Nepali text from PDF documents using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
